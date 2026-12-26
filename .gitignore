@@ -1,0 +1,20 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+*.code-workspace
+.idea/
+*.swp
+*.swo
+
+# Cache/buffer
+*.cache
+*.log
+
+# Build artifacts (if any)
+dist/
+build/
